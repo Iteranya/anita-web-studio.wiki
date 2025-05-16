@@ -1,39 +1,55 @@
-# Set Up Anita AI
 
-## Get Comfy With The Admin Panel
+# 🧠 Activating ANITA's AI Superpowers
 
-![image](https://github.com/user-attachments/assets/0bb2a578-72e6-4a72-bf3f-72d1496eaaeb)
+## 🖥️ First Steps with the Admin Panel
 
-This is the admin panel, where you start making your website. Now, in here, you can just make a new site. Like so: 
+![Admin Panel Screenshot](https://github.com/user-attachments/assets/0bb2a578-72e6-4a72-bf3f-72d1496eaaeb)
 
-![image](https://github.com/user-attachments/assets/40bafcb0-8f52-4576-ae49-eeea244b28a1)
+### Creating Your First Page
+1. **Start Fresh**  
+   Click "New Page" to begin your website journey  
+   ![New Page Creation](https://github.com/user-attachments/assets/40bafcb0-8f52-4576-ae49-eeea244b28a1)
 
-Click save page. You'll notice that you can't edit markdown or anything. That is 100% intentiona.
+2. **Initial Save**  
+   - Give your page a title  
+   - Click "Save Page" (basic info only for now)  
 
-You have to use Asta if you want to make a website. After saving it once, go click the edit icon and click the edit with asta button.
+> 💡 *Notice you can't edit content yet? That's by design! We'll use Asta for the magic.*
 
-This'll take you to this place~
+## ✍️ Meet Asta: Your AI-Powered Editor
 
-![image](https://github.com/user-attachments/assets/6b662af1-ad3a-4f2c-afd5-89e04ec7a06a)
+### Accessing the Editor
+1. Find your saved page in the list  
+2. Click the edit (✏️) icon  
+3. Select "Edit with Asta"  
 
-This is Asta AI Markdown Editor. It works even without AI, for now, let's just make a Hello World and save it with the button on top right corner.
+![Asta Editor Interface](https://github.com/user-attachments/assets/6b662af1-ad3a-4f2c-afd5-89e04ec7a06a)
 
-Once you've saved it, you can access your main site!
+### Creating Your First Content
+- Type `# Hello World` in the editor  
+- Click the save button (💾 top-right corner)  
+- Your page is now live at:  
+  `http://localhost:5451/your-page-name`
 
-http://localhost:5451/
+## 🌐 Viewing Your Creation
 
-![image](https://github.com/user-attachments/assets/2fd8a40f-8a45-4d36-9c62-7ee8fb5ff46d)
+### Homepage
+![Default Homepage](https://github.com/user-attachments/assets/2fd8a40f-8a45-4d36-9c62-7ee8fb5ff46d)
 
-And if you try accessing the new one...
+### Your New Page
+![Hello World Page](https://github.com/user-attachments/assets/491fa434-6da9-4b94-97e5-69d58e68b122)
 
-![image](https://github.com/user-attachments/assets/491fa434-6da9-4b94-97e5-69d58e68b122)
+## ⚡ Level Up with AI
 
-Behold, a simple hello world website!!
+Now that you've seen the basics, let's supercharge your site:
 
-But of course, the client won't be satisfied with this, right???
+1. **Locate Your Installation**  
+   - Manual install: Your cloned repo folder  
+   - Windows installer: `Documents/anita-cms/`
 
-Now let's crack open the repo and see we can make it better with AI
+2. **Next Steps**  
+   - Configure AI settings  
+   - Explore advanced editing features  
+   - Customize your site's appearance  
 
-If you were using the installer, you can find the anita-cms folder inside your default documents folder.
-
-See you in the next bit~
+> 🚀 *Pro Tip: The real magic happens when you combine Asta's editing with ANITA's AI capabilities!*
