@@ -9,7 +9,8 @@ The system is designed for easy customization while maintaining a clean codebase
 - **`routes/public_route.py`** - Controls all public-facing routes
 - **`static/public/`** - Directory for custom HTML files
 
-![public_route.py](https://github.com/user-attachments/assets/3d799c43-0711-4d73-81d3-dc35e86510ae)
+![Public Route](https://github.com/user-attachments/assets/258a9ca6-700d-459d-805a-5ae7c04d0a0a)
+
 
 ## Default Routing Behavior
 - The root path (`/`) automatically serves a blog gallery view
@@ -28,9 +29,8 @@ The system is designed for easy customization while maintaining a clean codebase
 
 3. **Post-Creation Editing**:
    - Aina understands site structure and can assist with:
-     - Layout adjustments
-     - Header/footer modifications
-     - SEO optimization
+   - Making a 'main' site that connects to other main site
+   - Making a header for an MPA
    - Or edit HTML manually for full control
 
 ## Coming Improvements
