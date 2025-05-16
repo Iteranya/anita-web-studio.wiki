@@ -8,16 +8,10 @@
 
 ## Quick Links
 - 🏁 [Getting Started](Getting-Started)
-- 🎮 [5-Minute Demo](#)
+- 🎮 [5-Minute Demo](Anita-Basic-Usage)
 - 🚨 [Security Warning](#) *(Please read!)*
-- 🤖 [AI Setup Guide](#)
-
-## Need Help?
-- "How do I..." → [Troubleshooting](#)
-- "I want to..." → [Feature Guides](#)
-- "Why doesn't..." → [FAQ](#)
-- *Just need emotional support?* → [Virtual Hugs](#)
+- 🤖 [AI Setup Guide](Anita-AI-Configuration)
 
 <div style="background: #fff4f6; padding: 15px; border-radius: 10px; margin-top: 20px;">
-⚠️ <strong>Beta Notice:</strong> Anita is like a golden retriever, she'll happily greet you from work and thinks the burglar is your late night guest.
+⚠️ <strong>Beta Notice:</strong> Anita is NOT safe enough for production use, please add your own security system or wait until more updates.
 </div>
