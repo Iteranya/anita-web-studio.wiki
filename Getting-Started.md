@@ -43,10 +43,17 @@ uv pip install -r requirements.txt
 ```bash
 # Start the enchanted server  
 python main.py
+# Use the Desktop Shortcut
+double click the new cute icon
 ```
 
 **Expected Output:**  
 ```text
-🌟 ANITA CMS is alive!  
-🔮 Admin panel: http://localhost:5666/admin  
+Starting Anita-CMS...
+INFO:     Will watch for changes in these directories: ['C:\\Users\\ASUS\\Documents\\anita-cms']
+INFO:     Uvicorn running on http://localhost:5451 (Press CTRL+C to quit)
 ```
+
+Go ahead and go to http://localhost:5451/admin/ to access the admin page! 
+
+See you there~
