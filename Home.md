@@ -7,7 +7,7 @@
 **Where three magical codebases became one ✨**
 
 ## Quick Links
-- 🏁 [Getting Started](#/Getting-Started)
+- 🏁 [Getting Started](Getting-Started)
 - 🎮 [5-Minute Demo](#)
 - 🚨 [Security Warning](#) *(Please read!)*
 - 🤖 [AI Setup Guide](#)
