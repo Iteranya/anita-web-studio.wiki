@@ -19,5 +19,5 @@
 - *Just need emotional support?* → [Virtual Hugs](#)
 
 <div style="background: #fff4f6; padding: 15px; border-radius: 10px; margin-top: 20px;">
-⚠️ <strong>Beta Notice:</strong> ANITA is like a excited puppy - full of potential but might chew your slippers. Back up often!
+⚠️ <strong>Beta Notice:</strong> Anita is like a golden retriever, she'll happily greet you from work and thinks the burglar is your late night guest.
 </div>
