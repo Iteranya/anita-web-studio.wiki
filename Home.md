@@ -9,7 +9,7 @@
 ## Quick Links
 - 🏁 [Getting Started](Getting-Started)
 - 🎮 [5-Minute Demo](Anita-Basic-Usage)
-- 🚨 [Security Warning](#) *(Please read!)*
+- 🚨 [Security Warning](Security-Warning) *(Please read!)*
 - 🤖 [AI Setup Guide](Anita-AI-Configuration)
 
 <div style="background: #fff4f6; padding: 15px; border-radius: 10px; margin-top: 20px;">
