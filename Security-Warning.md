@@ -1,56 +1,61 @@
-# 🚨 Security Notice for Anita CMS
 
-## ⚠️ Current State: Wide Open Barn Doors
+# 🔐 Security Update for Anita CMS
+
+## ✅ Current State: Locked Door (With a Key!)
 
 ```diff
-- THERE IS NO SECURITY SYSTEM
-- THERE IS NO LOGIN PAGE
-- THERE IS NO PROTECTION
++ BASIC AUTHENTICATION IMPLEMENTED
++ ADMIN-ONLY ACCESS
++ ENCRYPTED CREDENTIAL STORAGE (JSON)
++ COOKIE-BASED SESSION HANDLING
+- NO MULTI-USER SUPPORT YET
 ```
 
-Anita CMS currently has **zero authentication** - the admin panel is accessible to anyone who knows the URL. This is the digital equivalent of:
+Anita CMS now has a real lock on the admin panel. Not military-grade, but definitely no longer a “Free Car” with the keys in the ignition.
 
-1. Leaving your car unlocked  
-2. With the keys in the ignition  
-3. And a sign saying "FREE CAR"  
-4. In a Walmart parking lot  
+### 🔏 What’s New?
 
-## 🎰 Production Use = Russian Roulette
+* Admin login with username/password
+* Credentials stored securely (encrypted JSON, not hardcoded!)
+* Cookie-based sessions to stay logged in
+* Still single-admin only — no user roles (yet)
 
-If you deploy this publicly **without adding security**:
-- Your site **will** get hijacked
-- Your content **will** get replaced with casino ads
-- Your visitors **will** see "HELLO FROM HACKERMAN" banners
-- You **will** have a bad time
+## 🧨 Still Not Bulletproof
 
-*"But it's just a small site!"* → Bots don't care. They'll find you.
+This isn’t Fort Knox. It’s more like a sturdy lock on a cabin door:
 
-## 💼 Designed for Solo Maintainers
+* No multi-user support
+* No rate limiting (yet)
+* No 2FA
+* No brute force protection
+* No JWT or OAuth integrations (yet)
 
-Anita was built for:
-- The "IT Department" of one
-- Freelancers managing 50 client sites
-- Anyone who's simultaneously:
-  - The CEO
-  - The webmaster
-  - The janitor
+So yes, bots will still try. But now they need to guess credentials first.
 
-But even solo pilots need seatbelts!
+## 🧑‍💻 For Solo Maintainers Who Also Make Coffee
 
-## 🛠️ Help Wanted: Security Heroes
+Anita CMS is built for:
 
-We desperately need:
+* The lone tech whisperer of small businesses
+* The web admin who also fixes printers
+* The freelancer with 50 sites and 0 sleep
+
+You now have a seatbelt — but don’t go skydiving without a parachute.
+
+## 🙏 Help Still Wanted: Security Co-Pilots
+
 ```bash
-[ ] Authentication system      # Basic auth would be a start
-[ ] User management            # Even if just one admin account
-[ ] .env protection            # Please don't hardcode secrets
-[ ] Rate limiting              # Stop the brute force scripts
+[ ] Multi-user support
+[ ] Role-based access control
+[ ] Rate limiting / brute force defense
+[ ] .env file handling
+[ ] Login audit logs
 ```
 
-**Contribution rewards:**
-- Eternal gratitude
-- Your name in the README
-- A virtual high-five
-- Less guilt when sites get hacked
+Contribute and earn:
 
-*"Pull requests accepted from anyone who's ever cried while fixing a security bug"*
+* Your name immortalized in the README
+* A virtual high-five
+* One less item to panic about at 3AM
+
+“Pull requests accepted from anyone who’s ever rage-Googled ‘how did they even get in’.”
