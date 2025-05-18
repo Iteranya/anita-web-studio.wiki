@@ -7,7 +7,7 @@
 + BASIC AUTHENTICATION IMPLEMENTED
 + ADMIN-ONLY ACCESS
 + ENCRYPTED CREDENTIAL STORAGE (JSON)
-+ COOKIE-BASED SESSION HANDLING
++ COOKIE-BASED JWT SESSION HANDLING
 - NO MULTI-USER SUPPORT YET
 ```
 
@@ -28,7 +28,6 @@ This isn’t Fort Knox. It’s more like a sturdy lock on a cabin door:
 * No rate limiting (yet)
 * No 2FA
 * No brute force protection
-* No JWT or OAuth integrations (yet)
 
 So yes, bots will still try. But now they need to guess credentials first.
 
@@ -48,7 +47,6 @@ You now have a seatbelt — but don’t go skydiving without a parachute.
 [ ] Multi-user support
 [ ] Role-based access control
 [ ] Rate limiting / brute force defense
-[ ] .env file handling
 [ ] Login audit logs
 ```
 
