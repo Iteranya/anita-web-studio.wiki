@@ -9,9 +9,11 @@
 + ENCRYPTED CREDENTIAL STORAGE (JSON)
 + COOKIE-BASED JWT SESSION HANDLING
 - NO MULTI-USER SUPPORT YET
+- MIGHT HAVE SOME HOLES
 ```
 
-Anita CMS now has a real lock on the admin panel. Not military-grade, but definitely no longer a “Free Car” with the keys in the ignition.
+Anita CMS now has a real lock on the admin panel. Not military-grade, but definitely no longer a “Free Car” with the keys in the ignition. 
+But like, the windows are unlocked.
 
 ### 🔏 What’s New?
 
